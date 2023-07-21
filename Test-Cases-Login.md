@@ -1,6 +1,4 @@
-# Test Case: Login
-
-## Test Cases: About
+## About
 
 **All Test Cases Test Steps Video:** [Video (Youtube)](https://youtu.be/6Ldwqt-qWTA) 
 
@@ -32,6 +30,40 @@
 
 
 ## How To Set Test Case Criteria
+
+After running the spec, the script from file `test_registerAndLogin.jss` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_login.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of login and check the result of login 'success' or 'failed'.
+
+<details>
+<summary><b>Scripts: </b>Get test case criteria value from Excel to test login base on login|result </summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/73c4ebeb-bb49-4c72-8b43-307ea7fe8b31" alt="criterial-1" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/268bfa25-2d4a-4e5d-9c46-15122f36b85a" alt="criterial-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/58b44e3f-8ac4-40e2-8dde-f1999ae210c8" alt="criterial-3" width="800"/>
+</details>
+
+***
+
+### Test Cases Array: Criteria Keys & Sample Values 
+
+* **type:** Test case type which is 'login'
+* **testCaseName:** Test case name starts with 'login_' (e.g. 'login_01')
+
+**e.g.** e2eTestCaseArray = [{ type: 'login',    testCaseName: 'login_01' }]
+
+***
+
+### Test Cases Criteria: Criteria Keys & Sample Values 
+* **action: (Required)** Action to do in 'Signup / Login' page (e.g. 'login')
+  * **login:** Login only.
+  * **signup:** Signup. (For [Test Case: Register](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register)] 
+  * **logout:**  Login and logout after login.
+* **login|email:** Email for login.  (e.g. 'automated.test@mail.com')
+* **login|password:** Password for login. (e.g. 'automated.test@mail.com')
+* **login|name:** Username to check after login. (e.g. 'Automated Test')
+* **login|result: (Required)** Result of this login test case. (e.g. 'success')
+  * **success:** Result of login has to success. (Note: If set action as 'logout' login|result has to set as 'success')
+  * **failed-incorrect:** Result of login has to show the incorrect email or password after clicking the login button.
+  * **failed-filledPassword:**  Result of login password input has to show 'Please fill out this field.' after clicking the login button.
+  * **failed-filledEmail:**  Result of login email input has to show 'Please fill out this field.' after clicking the login button.
 
 ## Test Case: login_01
 
