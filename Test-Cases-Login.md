@@ -8,10 +8,28 @@
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 | login_01      | Test Function (Positive)    | [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_01) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA)    |Login with the correct email and the correct password.  | After clicking login, verify that 'Logged in as username' is visible   |
 | login_02      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_02) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=61)   | Login with the correct email and the correct password then logout.  | After clicking login, verify that 'Logged in as username' is visible and after clicking logout, check logout successfully.  |
-| login_03      | Test Function (Positive)    |   [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_03) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=112)  | Login with the incorrect email and the correct password.  |  Under the login form shows a message 'Your email or password is incorrect!'  after clicking the login button.  |
-| login_04      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_04) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=150)   | Login with the correct email and the incorrect password.  |  Under the login form shows a message 'Your email or password is incorrect!'  after clicking the login button.  |
+| login_03      | Test Function (Positive)    |   [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_03) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=112)  | Login with the correct email and the incorrect password.  |  Under the login form shows a message 'Your email or password is incorrect!' after clicking the login button.  |
+| login_04      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_04) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=150)   | Login with the incorrect email and the correct password.  |  Under the login form shows a message 'Your email or password is incorrect!' after clicking the login button.  |
 | login_05      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_05) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=181)   | Login with a filled-only email.  |  After click login, password input shows a message 'Please fill out this field.'  |
 | login_06      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login#test-case-login_06) <br> [Test Step: Video (Youtube)](https://youtu.be/6Ldwqt-qWTA?t=213)   |  Login with a filled-only password. |  After click login, email input shows a message 'Please fill out this field.'  |
+
+## How To Run Test
+
+#### 1. Open spec file `e2eTest_login.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test cases: login to loop test all test cases that set in array and save changes.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5660c78d-c243-48c7-9077-794f50a12829" alt="how-to-run-1" width="800"/>
+
+
+#### 2. Run command 
+<details>
+<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts' spec 'e2eTest_login.cy.js' to run spec >> Waiting for test results.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f2e904b6-5ed2-4066-921a-d8476e39b52d" alt="how-to-run-2-1" width="600"/>
+</details>
+
+<details>
+<summary><b>Run test from command: </b>by 'npm run login' which set as scripts in file 'package.json' to run test from spec file `e2eTest_login.cy.js` >> Waiting for test results with video recording.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/2ab52e43-bc72-4abd-80da-592f030e18f3" alt="how-to-run-2-2" width="800"/>
+</details>
+
 
 ## How To Set Test Case Criteria
 
@@ -27,25 +45,22 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="" alt="login_01-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/6208f14a-42f0-424a-9bb4-fa71fdf71c72" alt="login_01-test-case" width="1000"/>
 </details>
 
 **Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA)
 
 **Test Step Image:**
+
 <details>
-<summary><b>1. Visit:</b> Visit 'Signup/Login' page.</summary>
-<img src="" alt="login_01-01" width="1000"/>
+<summary><b>1. Login:</b> Visit 'Signup/Login' page. Login with the correct email and the correct password.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/88264a5b-b72b-41e1-9c3b-33ea0cd5da10" alt="login_01-01" width="1000"/>
 </details>
 
 <details>
-<summary><b>2. Login:</b> Login with the correct email and the correct password.</summary>
-<img src="" alt="login_01-02" width="1000"/>
-</details>
+<summary><b>2. Home:</b> Check login success with username shows in menu header.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/391ec6f8-dfd2-4264-8f50-cbf5a29d61ae" alt="login_01-02" width="1000"/>
 
-<details>
-<summary><b>3. Home:</b> Check login success.</summary>
-<img src="" alt="login_01-03" width="1000"/>
 </details>
 
 ## Test Case: login_02
@@ -60,35 +75,33 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="" alt="login_02-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/7daad3a2-845d-43b1-9344-04784cd69ab4" alt="login_02-test-case" width="1000"/>
 </details>
 
 **Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA?t=61)
 
 **Test Step Image:**
+
 <details>
-<summary><b>1. Visit:</b> Visit 'Signup/Login' page.</summary>
-<img src="" alt="login_02-01" width="1000"/>
+<summary><b>1. Login:</b> Visit 'Signup/Login' page. Login with the correct email and the correct password.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/a1354fb8-1433-4d06-85bd-bba8d741460c" alt="login_02-01" width="1000"/>
+
 </details>
 
 <details>
-<summary><b>2. Login:</b> Login with the correct email and the correct password.</summary>
-<img src="" alt="login_02-02" width="1000"/>
+<summary><b>2. Check:</b> Check login success with username shows in menu header.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/c01cb0ad-f819-4ed8-a00e-aebfc7d8efc3" alt="login_02-02" width="1000"/>
+</details>
+
+
+<details>
+<summary><b>3. Logout:</b> Click ‘Logout’ in the menu header.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/381c43cb-433c-4ea8-8099-a4c2fa8448a6" alt="login_02-03" width="1000"/>
 </details>
 
 <details>
-<summary><b>3. Check:</b> Check login success.</summary>
-<img src="" alt="login_02-03" width="1000"/>
-</details>
-
-<details>
-<summary><b>4. Logout:</b> Click ‘Logout’ in the menu header.</summary>
-<img src="" alt="login_02-04" width="1000"/>
-</details>
-
-<details>
-<summary><b>5. Check:</b> Check logout success.</summary>
-<img src="" alt="login_02-04" width="1000"/>
+<summary><b>4. Check:</b> Check logout success.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/a4745638-5a6a-489f-bb46-c676b8956877" alt="login_02-04" width="1000"/>
 </details>
 
 ## Test Case: login_03
@@ -97,31 +110,27 @@
 
 **Test Case Type:** Test Function (Negative) 
 
-**Test Case Detail:**  Login with the incorrect email and the correct password.
+**Test Case Detail:**  Login with the correct email and the incorrect password.
 
 **Expected Result:** Under the login form shows a message 'Your email or password is incorrect!'  after clicking the login button.
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="" alt="login_03-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/4a70e0ea-f0b9-4205-947f-f1bf1573e2d5" alt="login_03-test-case" width="1000"/>
 </details>
 
 **Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA?t=112)
 
 **Test Step Image:**
+
 <details>
-<summary><b>1. Visit:</b> Visit 'Signup/Login' page.</summary>
-<img src="" alt="login_03-01" width="1000"/>
+<summary><b>1. Login:</b> Visit 'Signup/Login' page. Login with the correct email and the incorrect password.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/94b28be2-5313-48a4-a50b-79f0ce5389a9" alt="login_03-01" width="1000"/>
 </details>
 
 <details>
-<summary><b>2. Login:</b> Login with the incorrect email and the correct password.</summary>
-<img src="" alt="login_03-02" width="1000"/>
-</details>
-
-<details>
-<summary><b>3. Check:</b> Under the login form shows a message 'Your email or password is incorrect!' after clicking the login button.</summary>
-<img src="" alt="login_03-03" width="1000"/>
+<summary><b>2. Check:</b> Under the login form shows a message 'Your email or password is incorrect!' after clicking the login button.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/4d384f49-14a1-4e24-bf9c-ad2039b55360" alt="login_03-02" width="1000"/>
 </details>
 
 ## Test Case: login_04
@@ -130,31 +139,27 @@
 
 **Test Case Type:** Test Function (Negative) 
 
-**Test Case Detail:**  Login with the correct email and the incorrect password.
+**Test Case Detail:**  Login with the incorrect email and the correct password.
 
 **Expected Result:** Under the login form shows a message 'Your email or password is incorrect!' after clicking the login button.
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="" alt="login_04-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/dcdd3ea1-a7e9-42fd-8435-69025288cd5f" alt="login_04-test-case" width="1000"/>
 </details>
 
 **Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA?t=150)
 
 **Test Step Image:**
+
 <details>
-<summary><b>1. Visit:</b> Visit 'Signup/Login' page.</summary>
-<img src="" alt="login_04-01" width="1000"/>
+<summary><b>1. Login:</b> Visit 'Signup/Login' page. Login with the incorrect email and the correct password.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b8546891-d6ae-4b63-a9e6-4eb8fca76e5d" alt="login_04-01" width="1000"/>
 </details>
 
 <details>
-<summary><b>2. Login:</b> Login with the correct email and the incorrect password.</summary>
-<img src="" alt="login_04-02" width="1000"/>
-</details>
-
-<details>
-<summary><b>3. Check:</b> Under the login form shows a message 'Your email or password is incorrect!'  after clicking the login button.</summary>
-<img src="" alt="login_04-03" width="1000"/>
+<summary><b>2. Check:</b> Under the login form shows a message 'Your email or password is incorrect!'  after clicking the login button.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/8ea69313-47f5-42aa-b999-703e25105839" alt="login_04-02" width="1000"/>
 </details>
 
 ## Test Case: login_05
@@ -169,25 +174,23 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="" alt="login_05-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/82a32522-1c7e-4887-bdfd-7ceb3214aa6d" alt="login_05-test-case" width="1000"/>
 </details>
 
 **Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA?t=181)
 
 **Test Step Image:**
+
 <details>
-<summary><b>1. Visit:</b> Visit 'Signup/Login' page.</summary>
-<img src="" alt="login_05-01" width="1000"/>
+<summary><b>1. Login:</b> Visit 'Signup/Login' page. Login with a filled-only email.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/ddaad6d4-f3c5-4524-96d0-75bbaaa956a5" alt="login_05-01" width="1000"/>
 </details>
 
 <details>
-<summary><b>2. Login:</b> Login with a filled-only email.</summary>
-<img src="" alt="login_05-02" width="1000"/>
-</details>
-
-<details>
-<summary><b>3. Check:</b> Password input shows a message 'Please fill out this field.' after clicking the login button.</summary>
-<img src="" alt="login_05-03" width="1000"/>
+<summary><b>2. Check:</b> Password input shows a message 'Please fill out this field.' after clicking the login button.</summary>
+<b>Note:</b> Image(2nd pic) was captured from test step video. When captured image(1st pic) from step in cypress open can't see input validation message.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/50681cfc-3998-443c-a70a-c0bf5c2bed7f" alt="login_05-02-01" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f66bb030-69a3-4771-a300-ff7a803ac858" alt="login_05-02-02" width="1000"/>
 </details>
 
 ## Test Case: login_06
@@ -202,25 +205,23 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="" alt="login_06-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/96eb6cb4-7d11-4b7d-af4f-624601d19d11" alt="login_06-test-case" width="1000"/>
 </details>
 
 **Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA?t=213)
 
 **Test Step Image:**
+
 <details>
-<summary><b>1. Visit:</b> Visit 'Signup/Login' page.</summary>
-<img src="" alt="login_06-01" width="1000"/>
+<summary><b>1. Login:</b> Visit 'Signup/Login' page. Login with a filled-only password.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/0c205a36-bb3a-4c40-8817-0031a4b007c4" alt="login_06-01" width="1000"/>
 </details>
 
 <details>
-<summary><b>2. Login:</b> Login with a filled-only password.</summary>
-<img src="" alt="login_06-02" width="1000"/>
-</details>
-
-<details>
-<summary><b>3. Check:</b> Email input shows a message 'Please fill out this field.' after clicking the login button.</summary>
-<img src="" alt="login_06-03" width="1000"/>
+<summary><b>2. Check:</b> Email input shows a message 'Please fill out this field.' after clicking the login button.</summary>
+<b>Note:</b> Image(2nd pic) was captured from test step video. When captured image(1st pic) from step in cypress open can't see input validation message.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/8cec02cf-ef5c-492b-ad3b-7399802ca0c5" alt="login_06-02-01" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/c44a08c3-84e1-4c0f-a75c-a31aebd9fab0" alt="login_06-02-02" width="1000"/>
 </details>
 
 
