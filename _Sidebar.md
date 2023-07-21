@@ -2,7 +2,6 @@
 ***
 #### [How To](https://github.com/awika-varathon/automationexercise/wiki/How-To)
 - [How To Run Test](https://github.com/awika-varathon/automationexercise/wiki/How-To#how-to-run-test)
-- [How To Set Test Case Criteria](https://github.com/awika-varathon/automationexercise/wiki/How-To#how-to-set-test-case-criteria)
 - [PDF Website Element Guide](https://github.com/awika-varathon/automationexercise/wiki/How-To#website-element-guide)
 ***
 #### [Test Cases: Login](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login)
