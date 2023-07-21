@@ -42,7 +42,7 @@ After running the spec, the script from file `test_visit.js` in folder `cypress/
 
 ***
 
-### Test Cases Criteria: Criteria Keys & Sample Values 
+### Test Cases Array: Criteria Keys & Sample Values 
 * **type:** Test case type which is 'visit'
 * **testCaseName:** Test case name starts with 'visit_' (e.g. 'visit_01')
 * **page:** Object key to get the website page config  (e.g. 'homepage')
