@@ -7,11 +7,84 @@
 | reg_01      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_01) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4)   |  Signup with the unregistered email address and correct signup details then delete the new account after signup.    |  - After click 'Create Account button' button, create account succussfuly with verify that 'ACCOUNT CREATED!' is visible. <br> - After click ‘Delete Account’ button, delete account succussfuly with verify that 'ACCOUNT DELETED!' is visible.   |
 | reg_02      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_02) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=113)   |  Signup with already the registered email address.   |   Under the signup form shows a message 'Email Address already exist!'  after clicking the signup button.  |
 | reg_03      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_03) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=144)   |  Signup with the incorect format of email address.   |  After click signup button, email input shows a message 'Please include an '@' in the email address..'  |
-| reg_04      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_05) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=214)   |  Signup with a filled-only email.  |  After click 'Signup' button, name input shows a validation message 'Please fill out this field.'   |
-| reg_05      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_05) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=214)   |  Login with a filled-only name.   |   After click 'Signup' button, email input shows a validation message 'Please fill out this field.'  |
+| reg_04      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_04) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=182)   |  Signup with a filled-only email.  |  After click 'Signup' button, name input shows a validation message 'Please fill out this field.'   |
+| reg_05      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_05) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=214)   |  Signup with a filled-only name.   |   After click 'Signup' button, email input shows a validation message 'Please fill out this field.'  |
 | reg_06      | Test Function (Negative)    |   [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-register_06) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=245)  |  Signup with the unregistered email address and an incorrect format Date of birth.   |   After clicking the button 'Create Account button', should not create an account successfully because the date of birth is wrong format.  |
 
+## How To Run Test
+
+#### 1. Open spec file `e2eTest_register.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test cases: register to loop test all test cases that set in array and save changes.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/9cff006b-1b7f-46a1-ab32-e48ebdaf9cf8" alt="how-to-run-1" width="800"/>
+
+#### 2. Run command 
+<details>
+<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts' spec 'e2eTest_register.cy.js' to run spec >> Waiting for test results.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/dcaa2e7e-64b6-40b7-99cd-52dac92aecb9" alt="how-to-run-2-1" width="600"/>
+</details>
+
+<details>
+<summary><b>Run test from command: </b>by 'npm run register' which set as scripts in file 'package.json' to run test from spec file `e2eTest_register.cy.js` >> Waiting for test results with video recording.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/40ed64c6-e87d-49e8-9cae-0c1c61fe3ec5" alt="how-to-run-2-2" width="800"/>
+</details>
+
 ## How To Set Test Case Criteria
+
+After running the spec, the script from file `test_registerAndLogin.js` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_register.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of register and check the result of register 'success' or 'failed'.
+
+<details>
+<summary><b>Scripts: </b>Get test case criteria value from Excel to test login base on login|result and signup|result </summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/c07a26db-4950-4a00-bcd1-8659ea84bc22" alt="criterial-1" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/268bfa25-2d4a-4e5d-9c46-15122f36b85a" alt="criterial-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/a38e9ed3-50b6-434d-91c5-33487b43452e" alt="criterial-3" width="800"/>
+</details>
+
+***
+
+### Test Cases Array: Criteria Keys & Sample Values 
+
+* **type:** Test case type which is 'register'
+* **testCaseName:** Test case name starts with 'reg_' (e.g. 'reg_01')
+
+**e.g.** e2eTestCaseArray = [{ type: 'register',   testCaseName: 'reg_01' }]
+
+***
+
+### Test Cases Criteria: Criteria Keys & Sample Values 
+
+* **action: (Required)** Action to do in 'Signup / Login' page which is 'signup' 
+* **login|email:** Email for signup in 'Signup / Login' page.  (e.g. 'automated.test@mail.com')
+* **login|name:**  Name for signup in 'Signup / Login' page. (e.g. 'Automated Test')
+* **login|result: (Required)** Result after clicking 'Signup' button in 'Signup / Login' page. (e.g. 'success')
+  * **success:** Result has to signup success and go to page filled account informations in signup form.
+  * **failed-exist:** Result of signup has to 'failed' with shows the incorrect email or password after clicking the 'Signup' button.
+  * **failed-formatEmail:**  Result of signup has to 'failed' with email input shows 'Please include an '@' in the email address..' after clicking the 'Signup' button.
+  * **failed-filledEmail:**  Result of signup has to 'failed' with email input shows 'Please fill out this field.' after clicking the 'Signup' button.
+  * **failed-filledName:**  Result of signup has to 'failed' with name input shows 'Please fill out this field.' after clicking the 'Signup' button.
+* **signup|title:** Title of this account. (e.g. 'Mr.')
+* **signup|Name:** Name of this account will reference from name for signup in 'Signup / Login' page. (e.g. 'Automated Test')
+* **signup|email:** Email of this account from email for signup in 'Signup / Login' page which can't changes.(e.g. 'automated.test@mail.com')
+* **signup|password:** Password of this account. (e.g. 'automatedTest')
+* **signup|day:** Day from date of birth of this account. (e.g. '1')
+* **signup|month:**  Month from date of birth of this account.  (e.g. 'January')
+* **signup|year:**  Year from date of birth of this account.  (e.g. '1999')
+* **signup|newsletter:** Checkbox for 'Sign up for our news letter!' (e.g. 'check'/'uncheck')
+* **signup|specialoffer:** Checkbox for 'Receive spectial offer's from our parthers!' (e.g. 'check'/'uncheck')
+* **signup|firstname:** First name of this account. (e.g. 'Automated')
+* **signup|lastname:** Last name of this account. (e.g. 'Test')
+* **signup|company:** Company of this account. (e.g. 'Tester Company')
+* **signup|address:** Address line 1 of this account. (e.g. '001, AA Building BB Street')
+* **signup|address2:** Address line 2 of this account. (e.g. 'CC District')
+* **signup|country:** Country of this account. (e.g. 'United States')
+* **signup|state:** State of this account. (e.g. 'New York')
+* **signup|city:** City of this account. (e.g. 'New York')
+* **signup|zipcode:** Zipcode of this account. (e.g. '10001')
+* **signup|mobile:** Mobile number of this account. (e.g. '00000000001')
+* **signup|result:** Result after clicking 'Create Account' button in signup form (e.g. 'success')
+  * **success:** Result has to filled account information in signup form success and go to create account page.
+  * **failed-dateOfBirth:** Result has to filled account information in signup form 'failed' with not go to create account page.
+* **signup|action:** Action after create account success (e.g. 'logout')
+  * **logout:** Logout from the new account.
+  * **delete:** Delete the new account.
 
 ## Test Case: reg_01
 
@@ -21,7 +94,7 @@
 
 **Test Case Detail:**  Signup with the unregistered email address and correct signup details then delete the new account after signup.
 
-**Expected Result:** After click login, verify that 'Logged in as username' is visible
+**Expected Result:** After click login, verify that 'Logged in as username' is visible and after click ‘Delete Account’ button, delete account succussfuly with verify that 'ACCOUNT DELETED!' is visible.
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
