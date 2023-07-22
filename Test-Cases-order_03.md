@@ -16,7 +16,7 @@ Create order_03 page
 * **Payment Account:** defaultCard
 * **Payment Result:** Success
 
-**Expected Result:** Buy 1 product of the correct qty successfully with the invoice is correct with username and order summary
+**Expected Result:** Buy ‘Blue Top’ of the correct 1 qty successfully with the invoice is correct with username and order summary.
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
