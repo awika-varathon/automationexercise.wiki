@@ -4,10 +4,10 @@
 **Test Case Type:** Test Function (Positive) 
 
 **Test Case Detail:**  
-* **Order:** 
-  -  Action: Add 
+* **Order 1:** 
   -  Page: Home page
-  -  Section: Feature items from 'product card'
+  -  Section: Feature items
+  -  Action: Add from 'product card'
   -  Product: ‘Blue Top’ 1 qty
   -  Login/Signup: Login after adding product
 * **User Account:** automatedUser
@@ -21,7 +21,6 @@
 <summary><b>Test Case Criteria</b></summary>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/2cd38580-2db5-4a40-a506-e1510735f447" alt="order_01-test-case" width="1000"/>
 </details>
-
 
 ## Test Step
 
