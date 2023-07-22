@@ -11,7 +11,7 @@
   -  Product: ‘Blue Top’ 1 qty
   -  Login/Signup: Login after adding product
 * **User Account:** automatedUser
-* **Paymen Account:** defaultCard
+* **Payment Account:** defaultCard
 * **Payment Result:** Success
 
 
