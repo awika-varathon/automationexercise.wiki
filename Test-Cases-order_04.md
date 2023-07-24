@@ -71,7 +71,7 @@ Create order_04 page
 </details>
 
 <details>
-<summary><b>6. Shopping Cart Page:</b> Visit ‘Cart’ page. Check 'Cart Info' table again after login and click the button 'Proceed to checkout' to checkout the order.</summary>
+<summary><b>6. Shopping Cart Page:</b> Visit ‘Cart’ page. Check 'Cart Info' table again after login.</summary>
 <br><b>Order 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b1b15e3b-c293-4d81-8724-ff0ea241eebc" alt="order_04-06-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/52bf8f2f-67e4-4991-98c7-01ea29b17a2d" alt="order_04-06-02" width="1000"/>
