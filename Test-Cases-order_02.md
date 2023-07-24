@@ -4,7 +4,7 @@
 **Test Case Type:** Test Function (Positive) 
 
 **Test Case Detail:**  
-* **Order:** 
+* **Order: Product 01 (Add)** 
   -  Page: Products page
   -  Section: Recommended items
   -  Action: Add from 'product card'
@@ -57,7 +57,7 @@
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/080ff54e-48ad-4ead-96d8-464f9e326f39" alt="order_03-04-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f5004d74-1b5c-493e-9aa5-c67c4be6d446" alt="order_03-04-02-02" width="1000"/>
 
-<br><b>Review Your Order: Order 01</b><br>
+<br><b>Review Your Order: Product 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5bf7ac61-379a-4785-9c8b-84e3574665ff" alt="order_03-04-03-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/81337ce7-ddb3-477e-8e3c-7fe4610fe72c" alt="order_03-04-03-02" width="1000"/>
 
