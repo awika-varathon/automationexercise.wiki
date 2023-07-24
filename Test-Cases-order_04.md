@@ -1,19 +1,17 @@
-Create order_04 page
-
 ## About Test Case
 **Test Case:** order_04
 
 **Test Case Type:** Test Function (Positive) 
 
 **Test Case Detail:**  
-* **Order: 01** 
+* **Order: Product 01 (Add)** 
   -  Page: Products page
   -  Section: Sidebar 'Brands' click 'Polo'
   -  Action: Add from 'View Product' page
   -  Product: ‘Blue Top’ 3 qty
   -  Login/Signup: Login after adding product
 
-* **Order: 02** 
+* **Order: Product 02 (Add)** 
   -  Page: Home page
   -  Section: Sidebar 'Category' click 'Women > Dress'
   -  Action: Add from 'product card'
@@ -90,10 +88,10 @@ Create order_04 page
 
 <details>
 <summary><b>9. Shopping Cart Page:</b> Check 'Cart Info' table that adds the 2nd product correctly and click the button 'Proceed to checkout' to checkout the order.</summary>
-<br><b>Order 01</b><br>
+<br><b>Product 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/24f5fbc2-ffa5-435b-8493-c5e4b8c2f441" alt="order_04-09-01-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f5e20a79-fde7-405d-9f11-5cbd64f52627" alt="order_04-09-01-02" width="1000"/>
-<br><b>Order 02</b><br>
+<br><b>Product 02</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/6e6b07bd-7b97-4601-86d5-811ac64321f4" alt="order_04-09-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/884fd07e-2010-4187-81f0-9d594a06fbce" alt="order_04-09-02-02" width="1000"/>
 </details>
@@ -108,11 +106,11 @@ Create order_04 page
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/60a0eeb5-ac5c-4ecd-9918-b95207d40836" alt="order_04-10-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/4460ebdc-546b-4d74-8150-f044f0562632" alt="order_04-10-02-02" width="1000"/>
 
-<br><b>Review Your Order: Order 01</b><br>
+<br><b>Review Your Order: Product 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/c0c636ec-ef80-4fdb-ad86-847910eda42d" alt="order_04-10-03-01-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/cf172b2c-1ef2-4e5d-80d6-4dacae632a8e" alt="order_04-10-03-01-02" width="1000"/>
 
-<br><b>Review Your Order: Order 02</b><br>
+<br><b>Review Your Order: Product 02</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b9e0f007-f83d-49d2-af3a-f1c4782898d0" alt="order_04-10-03-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/3378ef26-5f03-4efc-9f91-051ca497f903" alt="order_04-10-03-02-02" width="1000"/>
 
