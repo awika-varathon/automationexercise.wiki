@@ -4,7 +4,7 @@
 **Test Case Type:** Test Function (Positive) 
 
 **Test Case Detail:**  
-* **Order 1:** 
+* **Order: Product 01 (Add)** 
   -  Page: Home page
   -  Section: Feature items
   -  Action: Add from 'product card'
@@ -13,7 +13,6 @@
 * **User Account:** automatedUser
 * **Payment Account:** defaultCard
 * **Payment Result:** Success
-
 
 **Expected Result:** Buy ‘Blue Top’ of the correct 1 qty successfully with the invoice is correct with username and order summary.
 
@@ -62,7 +61,7 @@
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/c65ff5dc-b155-4c53-8e3d-c3b170993e59" alt="order_01-05-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/29f59520-8884-4d60-a9f9-b7ae4252783a" alt="order_01-05-02-02" width="1000"/>
 
-<br><b>Review Your Order: Order 01</b><br>
+<br><b>Review Your Order: Product 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/734736c3-9165-4f4b-bc7d-0948c13ca7ce" alt="order_01-05-03-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/e386ea15-87b5-433e-9454-0abd5fc55c3b" alt="order_01-05-03-02" width="1000"/>
 
