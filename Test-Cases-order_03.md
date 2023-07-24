@@ -1,12 +1,10 @@
-Create order_03 page
-
 ## About Test Case
 **Test Case:** order_03
 
 **Test Case Type:** Test Function (Positive) 
 
 **Test Case Detail:**  
-* **Order:** 
+* **Order: Product 01 (Add)** 
   -  Page: Products page
   -  Section: Search >> Feature items
   -  Action: Add from 'product card'
@@ -69,7 +67,7 @@ Create order_03 page
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/0e688e22-e00f-4733-8106-d5683e8be423" alt="order_03-06-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/36915c78-27ab-4691-a51c-abae2dad6bc7" alt="order_03-06-02-02" width="1000"/>
 
-<br><b>Review Your Order: Order 01</b><br>
+<br><b>Review Your Order: Product 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/06e8f4f4-6190-4142-8fb9-aa9517e1105c" alt="order_03-06-03-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/0e1cc4fa-be69-4b9d-bb1e-d06ae75aea91" alt="order_03-06-03-02" width="1000"/>
 
