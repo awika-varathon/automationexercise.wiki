@@ -24,7 +24,7 @@ Create order_04 page
 * **Paymen Account:** defaultCard
 * **Payment Result:** Success
 
-**Expected Result:** Buy ‘Blue Top’ of the correct 3 qt and ‘'Stylish Dress’ of the correct 1 qty successfully with the invoice is correct with username and order summary.
+**Expected Result:** Buy ‘Blue Top’ of the correct 3 qty and ‘'Stylish Dress’ of the correct 1 qty successfully with the invoice is correct with username and order summary.
 
 
 <details>
@@ -57,7 +57,7 @@ Create order_04 page
 </details>
 
 <details>
-<summary><b>4. Shopping Cart Page:</b> Visit ‘Card’ page after adding the product to checkout the order. Check 'Cart Info' table that adds the 1st product correctly and click the button 'Proceed to checkout' to checkout the order.</summary>
+<summary><b>4. Shopping Cart Page:</b> Visit ‘Cart’ page after adding the product to checkout the order. Check 'Cart Info' table that adds the 1st product correctly and click the button 'Proceed to checkout' to checkout the order.</summary>
 <br><b>Order 01</b><br>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b23111f8-791a-47d4-b5c8-2a992c8359af" alt="order_04-04-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/8d2ea8fc-3f55-4e38-b4e9-30aab778660b" alt="order_04-04-02" width="1000"/>
