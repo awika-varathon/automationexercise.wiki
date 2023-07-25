@@ -15,7 +15,7 @@
 
 ## How To Run Test
 
-#### 1. Open spec file `e2eTest_visit.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test cases: visit to loop test all test cases that set in array and save changes.
+#### 1. Open spec file `e2eTest_visit.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test case type 'visit' to loop test all test cases that set in array and save changes.
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f3dc01c2-5e36-410e-89d3-841a320b86a4" alt="how-to-run-1" width="800"/>
 
 #### 2. Run command 
@@ -37,7 +37,11 @@ After running the spec, the script from file `test_visit.js` in folder `cypress/
 <summary><b>Scripts: </b>Get website page config as object to click menu header and check url and elements in page.</summary>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/45e6c1b5-149c-4885-8e90-1478a43fca14" alt="criterial-1" width="800"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/61c98167-3e89-442a-bb2e-eb2c0428b9c2" alt="criterial-2" width="800"/>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5a8a398e-a076-469f-9484-4b9e3906b336" alt="criterial-3" width="800"/>
+</details>
+
+<details>
+<summary><b>Config: </b>The website page config from file 'websiteMeunConfig.json'</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5a8a398e-a076-469f-9484-4b9e3906b336" alt="config-1" width="800"/>
 </details>
 
 ***
