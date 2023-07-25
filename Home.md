@@ -8,47 +8,47 @@
 # Project Progress
 
 **Developing Timeline**: **July 2023**<br>
-**Progress:** **WIP (Update 21 July 2023)**
+**Progress:** **WIP (Update 25 July 2023)**
 
 ***
 
-**Test Case: 2e2 Order**
-- [x] Developing test scripts (100%)
-- [ ] Writting Wiki 
-
-**Test Case: Login & Logout**
+**Test Case Type: e2e Order - Test e2e order products in the website.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
 
-**Test Case: Register (Signup)**
+**Test Case Type: login - Test login & logout in 'Signup / Login' page.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
 
-**Test Case: Visit Page (Click menu)**
+**Test Case Type: register - Test signup in 'Signup / Login' page.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
 
-**Test Case: Filled form 'Write Your Review' Section in view product detail page**
+**Test Case Type: visit - Test visit page by clicking menu and check elements in page.**
+- [x] Developing test scripts (100%)
+- [x] Writting Wiki (100%)
+
+**Test Case Type: review - Test filled form 'Write Your Review' section in view product detail page.**
 - [x] Developing test scripts (50%)
 - [ ] Writting Wiki
 
-**Test Case: Filled form 'Contact us' in 'Contact us' page**
+**Test Case Type: contact - Test filled form 'Contact us' in 'Contact us' page.**
 - [x] Developing test scripts (50%)
 - [ ] Writting Wiki
 
-**Test Case: Filled 'Subscription' Section**
+**Test Case Type: subscription - Test filled 'Subscription' section.**
 - [x] Developing test scripts (50%)
 - [ ] Writting Wiki
 
-**Test Case: Search product**
-- [ ] Developing test scripts (0%)
+**Test Case Type: search - Search product in 'Products' Page and check products in 'Search' page.**
+- [ ] Developing test scripts (20%)
 - [ ] Writting Wiki
 
-**Test Case: Visit & check product in category pages**
+**Test Case Type: category - Visit & check products in 'Category' pages**
 - [x] Developing test scripts (20%)
 - [ ] Writting Wiki
 
-**Test Case: Visit & check product in brands pages**
+**Test Case: brands - Visit & check products in 'Brands' pages**
 - [x] Developing test scripts (20%)
 - [ ] Writting Wiki
 
