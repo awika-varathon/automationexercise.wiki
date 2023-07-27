@@ -8,7 +8,7 @@
 # Project Progress
 
 **Developing Timeline**: **July 2023**<br>
-**Progress:** **WIP (Update 25 July 2023)**
+**Progress:** **WIP (Update 27 July 2023)**
 
 ***
 
@@ -41,15 +41,15 @@
 - [ ] Writting Wiki
 
 **Test Case Type: search - Search product in 'Products' Page and check products in 'Search' page.**
-- [ ] Developing test scripts (20%)
+- [x] Developing test scripts (90%)
 - [ ] Writting Wiki
 
 **Test Case Type: category - Visit & check products in 'Category' pages**
-- [x] Developing test scripts (20%)
+- [x] Developing test scripts (90%)
 - [ ] Writting Wiki
 
-**Test Case: brands - Visit & check products in 'Brands' pages**
-- [x] Developing test scripts (20%)
+**Test Case: brand - Visit & check products in 'Brands' pages**
+- [x] Developing test scripts (90%)
 - [ ] Writting Wiki
 
 
