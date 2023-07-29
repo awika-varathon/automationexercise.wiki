@@ -13,30 +13,30 @@
 
 ## How To Run Test
 
-#### 1. Open spec file `e2eTest_login.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test cases: login to loop test all test cases that set in array and save changes.
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5660c78d-c243-48c7-9077-794f50a12829" alt="how-to-run-1" width="800"/>
+#### 1. Open spec file `e2eTest_login.cy.js` in folder `cypress/e2e/scripts/test_filledForm` Set test case in e2eTestCaseArray based on test cases: login to loop test all test cases that set in array and save changes.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/bacb9302-78a7-41e5-9a07-4ceb1bf7361a" alt="how-to-run-1" width="800"/>
 
 
 #### 2. Run command 
 <details>
-<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts' spec 'e2eTest_login.cy.js' to run spec >> Waiting for test results.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f2e904b6-5ed2-4066-921a-d8476e39b52d" alt="how-to-run-2-1" width="600"/>
+<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts/test_filledForm' spec 'e2eTest_login.cy.js' to run spec >> Waiting for test results.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/1f7d3d8c-daa8-4e0c-ad63-438b5570938c" alt="how-to-run-2-1" width="800"/>
 </details>
 
 <details>
 <summary><b>Run test from command: </b>by 'npm run login' which set as scripts in file 'package.json' to run test from spec file `e2eTest_login.cy.js` >> Waiting for test results with video recording.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/2ab52e43-bc72-4abd-80da-592f030e18f3" alt="how-to-run-2-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/1aa3b518-c9aa-4c38-90dc-9be5c134df7c" alt="how-to-run-2-2" width="800"/>
 </details>
 
 
 ## How To Set Test Case Criteria
 
-After running the spec, the script from file `test_registerAndLogin.jss` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_login.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of login and check the result of login 'success' or 'failed'.
+After running the spec, the script from file `test_registerAndLogin.js` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_login.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of login and check the result of login 'success' or 'failed'.
 
 <details>
 <summary><b>Scripts: </b>Get test case criteria value from Excel to test login base on login|result </summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/73c4ebeb-bb49-4c72-8b43-307ea7fe8b31" alt="criterial-1" width="800"/>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/268bfa25-2d4a-4e5d-9c46-15122f36b85a" alt="criterial-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/d3541238-8496-49b5-b86a-5b639bfd20e9" alt="criterial-1" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/9aaea9f3-76e2-42b2-90c2-4a1e84cf8e76" alt="criterial-2" width="800"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/58b44e3f-8ac4-40e2-8dde-f1999ae210c8" alt="criterial-3" width="800"/>
 </details>
 
