@@ -15,33 +15,33 @@
 
 ## How To Run Test
 
-#### 1. Open spec file `e2eTest_visit.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test case type 'visit' to loop test all test cases that set in array and save changes.
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/f3dc01c2-5e36-410e-89d3-841a320b86a4" alt="how-to-run-1" width="800"/>
+#### 1. Open spec file `e2eTest_visit.cy.js` in folder `cypress/e2e/scripts/test_checkElements` Set test case in e2eTestCaseArray based on test case type 'visit' to loop test all test cases that set in array and save changes.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/53f3bc84-8e31-4fd1-9233-54623c33d9c4" alt="how-to-run-1" width="800"/>
 
 #### 2. Run command 
 <details>
-<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts' spec 'e2eTest_visit.cy.js' to run spec >> Waiting for test results.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/eb3b37d6-ecb8-41c2-bd96-f7da2c6a2d20" alt="how-to-run-2-1" width="600"/>
+<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts/test_checkElements' spec 'e2eTest_visit.cy.js' to run spec >> Waiting for test results.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/d1382b06-65aa-4c2a-a668-32c3c3a9f7aa" alt="how-to-run-2-1" width="800"/>
 </details>
 
 <details>
 <summary><b>Run test from command: </b>by 'npm run visit' which set as scripts in file 'package.json' to run test from spec file `e2eTest_visit.cy.js` >> Waiting for test results with video recording.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/2cbe7f34-a21b-4b9a-82c9-adcbb211ada8" alt="how-to-run-2-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/32b2097f-0bf7-47e9-aa29-596f146c61c2" alt="how-to-run-2-2" width="800"/>
 </details>
 
 ## How To Set Test Case Criteria
 
-After running the spec, the script from file `test_visit.js` in folder `cypress/support/test_scripts` will get the website page config from file `websiteMeunConfig.json` in folder `cypress/fixtures/configJSON` as the object to click the menu header, check the URL, and loop check elements in the page are exist or contain text by using the value from key 'page' from each test case in e2eTestCaseArray as key to get the object of website page config. And at the end of the script, scripts will collect all failed cases of check URLs and elements are not exist or do not contain text as error messages and return failed test results. 
+After running the spec, the script from file `test_visit.js` in folder `cypress/support/test_scripts/test_checkElements` will get the website page config from file `websiteMenuConfig.json` in folder `cypress/fixtures/configJSON` as the object to click the menu header, check the URL, and loop check elements in the page are exist or contain text by using the value from key 'page' from each test case in e2eTestCaseArray as key to get the object of website page config. And at the end of the script, scripts will collect all failed cases of check URLs and elements are not exist or do not contain text as error messages and return failed test results. 
 
 <details>
 <summary><b>Scripts: </b>Get website page config as object to click menu header and check url and elements in page.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/45e6c1b5-149c-4885-8e90-1478a43fca14" alt="criterial-1" width="800"/>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/61c98167-3e89-442a-bb2e-eb2c0428b9c2" alt="criterial-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/9a9bff61-df62-470c-a124-31bca796454d" alt="criterial-1" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/89a1e04a-86cb-4724-9c06-cd24c8e35597" alt="criterial-2" width="800"/>
 </details>
 
 <details>
-<summary><b>Config: </b>The website page config from file 'websiteMeunConfig.json'</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5a8a398e-a076-469f-9484-4b9e3906b336" alt="config-1" width="800"/>
+<summary><b>Config: </b>The website page config from file 'websiteMenuConfig.json'</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/8bd312ff-47ee-4d00-81f3-29d5cf642338" alt="config-1" width="800"/>
 </details>
 
 ***
