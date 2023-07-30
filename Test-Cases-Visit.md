@@ -31,7 +31,7 @@
 
 ## How To Set Test Case Criteria
 
-After running the spec, the script from file `test_visit.js` in folder `cypress/support/test_scripts/test_checkElements` will get the website page config from file `websiteMenuConfig.json` in folder `cypress/fixtures/configJSON` as the object to click the menu header, check the URL, and loop check elements in the page are exist or contain text by using the value from key 'page' from each test case in e2eTestCaseArray as key to get the object of website page config. And at the end of the script, scripts will collect all failed cases of check URLs and elements are not exist or do not contain text as error messages and return failed test results. 
+After running the spec, the script from file `test_visit.js` in folder `cypress/support/test_scripts` will get the website page config from file `websiteMenuConfig.json` in folder `cypress/fixtures/configJSON` as the object to click the menu header, check the URL, and loop check elements in the page are exist or contain text by using the value from key 'page' from each test case in e2eTestCaseArray as key to get the object of website page config. And at the end of the script, scripts will collect all failed cases of check URLs and elements are not exist or do not contain text as error messages and return failed test results. 
 
 <details>
 <summary><b>Scripts: </b>Get website page config as object to click menu header and check url and elements in page.</summary>
