@@ -8,49 +8,54 @@
 # Project Progress
 
 **Developing Timeline**: **July 2023**<br>
-**Progress:** **WIP (Update 27 July 2023)**
+**Progress:** **WIP (Update 30 July 2023)**
 
-***
 
-**Test Case Type: e2e Order - Test e2e order products in the website.**
+## Test Check Elements
+**Test Case Type: Visit - Test visit website page by clicking menu and check elements in page.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
 
-**Test Case Type: login - Test login & logout in 'Signup / Login' page.**
+## Test Check Products
+
+**Test Case Type: Brands - Visit & check products in Brands pages**
+- [x] Developing test scripts (100%)
+- [ ] Writting Wiki
+
+**Test Case Type: Category - Visit & check products in Category pages**
+- [x] Developing test scripts (100%)
+- [ ] Writting Wiki
+
+**Test Case Type: Search - Search the product in Products Page and check products in Search page.**
+- [x] Developing test scripts (100%)
+- [ ] Writting Wiki
+
+## Test Filled Form
+
+**Test Case Type: Contact - Test filled form 'Contact us' on Contact us page.**
+- [x] Developing test scripts (100%)
+- [ ] Writting Wiki
+
+**Test Case Type: Login - Test filled form login on Signup / Login page.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
 
-**Test Case Type: register - Test signup in 'Signup / Login' page.**
+**Test Case Type: Register - Test filled form signup on Signup / Login page.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
 
-**Test Case Type: visit - Test visit page by clicking menu and check elements in page.**
+**Test Case Type: Review - Test filled form 'Write Your Review' section on view product detail page.**
+- [x] Developing test scripts (100%)
+- [ ] Writting Wiki
+
+**Test Case Type: Subscription - Test filled form 'Subscription' section on website page.**
+- [x] Developing test scripts (100%)
+- [ ] Writting Wiki
+
+## Test e2e
+**Test Case Type: e2e Order - Test e2e order to buy products on website.**
 - [x] Developing test scripts (100%)
 - [x] Writting Wiki (100%)
-
-**Test Case Type: review - Test filled form 'Write Your Review' section in view product detail page.**
-- [x] Developing test scripts (50%)
-- [ ] Writting Wiki
-
-**Test Case Type: contact - Test filled form 'Contact us' in 'Contact us' page.**
-- [x] Developing test scripts (50%)
-- [ ] Writting Wiki
-
-**Test Case Type: subscription - Test filled 'Subscription' section.**
-- [x] Developing test scripts (50%)
-- [ ] Writting Wiki
-
-**Test Case Type: search - Search product in 'Products' Page and check products in 'Search' page.**
-- [x] Developing test scripts (90%)
-- [ ] Writting Wiki
-
-**Test Case Type: category - Visit & check products in 'Category' pages**
-- [x] Developing test scripts (90%)
-- [ ] Writting Wiki
-
-**Test Case: brand - Visit & check products in 'Brands' pages**
-- [x] Developing test scripts (90%)
-- [ ] Writting Wiki
 
 
 # Automation Testing Tool:
