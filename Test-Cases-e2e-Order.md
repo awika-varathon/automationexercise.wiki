@@ -23,18 +23,18 @@ From the website's function, creating e2e test cases in 3 groups.
 
 ## How To Run Test
 
-#### 1. Open spec file `e2eTest_e2eOrder.cy.js` in folder `cypress/e2e/scripts` Set test case in e2eTestCaseArray based on test cases type 'e2eOrder' to loop test all test cases that set in array and save changes.
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/4646d99a-3e3b-4175-9121-6d8fc16c7ecc" alt="how-to-run-1" width="800"/>
+#### 1. Open spec file `e2eTest_e2eOrder.cy.js` in folder `cypress/e2e/scripts/test_e2e` Set test case in e2eTestCaseArray based on test cases type 'e2eOrder' to loop test all test cases that set in array and save changes.
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/bdd6a0f1-99d4-43e5-a59f-055cc6e9cca7" alt="how-to-run-1" width="800"/>
 
 #### 2. Run command 
 <details>
-<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts' spec 'e2eTest_e2eOrder.cy.js' to run spec >> Waiting for test results.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/0c25a97c-2960-4b2e-9412-f39e9cdd812d" alt="how-to-run-2-1" width="600"/>
+<summary><b>Open Cypress: </b>by 'npx cypress open'. E2E Tesing >> Choose a browser as 'Chrome' >> Select '2e2/scripts/test_e2e' spec 'e2eTest_e2eOrder.cy.js' to run spec >> Waiting for test results.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/3b2fd670-b4cb-429b-bbc7-ca9302042096" alt="how-to-run-2-1" width="800"/>
 </details>
 
 <details>
 <summary><b>Run test from command: </b>by 'npm run e2eOrder' which set as scripts in file 'package.json' to run test from spec file 'e2eTest_e2eOrder.cy.js' >> Waiting for test results with video recording.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/a182dad4-e8d8-41b7-974f-b5e292376c5b" alt="how-to-run-2-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/27d9987c-41cd-4ef1-a692-d02625e302d1" alt="how-to-run-2-2" width="800"/>
 </details>
 
 ## How To Set Test Case Criteria
@@ -47,27 +47,25 @@ After running the spec, the script from file `test_e2eOrder.js` in folder `cypre
 
 <details>
 <summary><b>Scripts: </b>Get test case criteria value and convert the criteria value as an object array with product's detail,the product's total, and user account detail. </summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/ed4c71d7-b91e-4c9a-8a5b-c08e6f1b8554" alt="criterial-1" width="800"/>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/1db9551a-b9d7-4c88-a9fa-5af0a0a79b86" alt="criterial-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/95ba2f50-c296-4474-8057-00398b08d699" alt="criterial-1" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/d6f515c2-ccac-464f-bf58-9be66fc1ae05" alt="criterial-2" width="800"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/29567554-aeda-4f80-9f33-a69db9b917e4" alt="criterial-3" width="800"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/a38011a1-226b-4407-b202-16b539d0b1e6" alt="criterial-4" width="800"/>
 </details>
 
 <details>
 <summary><b>Config: </b>The website product details from file 'productsConfig.json'</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/ed82c309-5092-4cb9-8440-d86c5c02397c" alt="config-1" width="800"/>
-
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/2815c16e-a1b3-4641-8c77-2efe302fe803" alt="config-1" width="800"/>
 </details>
 
 <details>
 <summary><b>Config: </b>User account details from file 'userConfig.json'</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/0b10e1b8-edad-49ea-8a11-4dce6b7e25c7" alt="config-2" width="800"/>
-
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5872719c-e231-4701-b921-dbcc558800be" alt="config-2" width="800"/>
 </details>
 
 <details>
 <summary><b>Config: </b>Payment card details from file 'paymentConfig.json'</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/9853700d-be4c-453e-9683-d224b2273b91" alt="config-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/967169ae-7f73-4a53-92c1-66211dd4c5e0" alt="config-2" width="800"/>
 </details>
 
 
