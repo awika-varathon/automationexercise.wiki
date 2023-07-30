@@ -30,7 +30,7 @@
 
 ## How To Set Test Case Criteria
 
-After running the spec, the script from file `test_registerAndLogin.js` in folder `cypress/support/test_scripts/test_filledForm` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_register.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of register and check the result of register 'success' or 'failed'.
+After running the spec, the script from file `test_registerAndLogin.js` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_register.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of register and check the result of register 'success' or 'failed'.
 
 <details>
 <summary><b>Scripts: </b>Get test case criteria value from Excel to test login base on login|result and signup|result </summary>
