@@ -13,11 +13,11 @@
 - [**Test Case Type: Search (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Brands)
 
 ## Test: Filled Form
-- [**Test Case Type: Contact Us (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Contact-Us)
+- [**Test Case Type: Contact Us**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Contact-Us)
 - [**Test Case Type: Login**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Login)
 - [**Test Case Type: Register**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register)
-- [**Test Case Type: Write Your Review (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Write-Your-Review)
-- [**Test Case Type: Subscription (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Subscription)
+- [**Test Case Type: Write Your Review**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Write-Your-Review)
+- [**Test Case Type: Subscription**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Subscription)
 
 
 ## Test: e2e
