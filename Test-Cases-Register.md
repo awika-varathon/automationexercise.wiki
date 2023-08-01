@@ -1,15 +1,16 @@
 ## Test Cases: About
 
-**All Test Cases Test Steps Video:** [Video (Youtube)](https://youtu.be/77xdBmJIfP4) 
+**All Test Cases Test Steps Video:** [Video (Youtube)](https://youtu.be/yj741Sh6x14) 
 
 | Name  | Test Case Type | Test Step  |  Detail  |  Expected Result  | 
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-| reg_01      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_01) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4)   |  Signup with the unregistered email address and correct signup details then delete the new account after signup.    |  - After click 'Create Account button' button, create account succussfuly with verify that 'ACCOUNT CREATED!' is visible. <br> - After click ‘Delete Account’ button, delete account succussfuly with verify that 'ACCOUNT DELETED!' is visible.   |
-| reg_02      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_02) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=113)   |  Signup with already the registered email address.   |   Under the signup form shows a message 'Email Address already exist!'  after clicking the signup button.  |
-| reg_03      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_03) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=144)   |  Signup with the incorect format of email address.   |  After click signup button, email input shows a message 'Please include an '@' in the email address..'  |
-| reg_04      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_04) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=182)   |  Signup with a filled-only email.  |  After click 'Signup' button, name input shows a validation message 'Please fill out this field.'   |
-| reg_05      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_05) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=214)   |  Signup with a filled-only name.   |   After click 'Signup' button, email input shows a validation message 'Please fill out this field.'  |
-| reg_06      | Test Function (Negative)    |   [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_06) <br> [Test Step: Video (Youtube)](https://youtu.be/77xdBmJIfP4?t=245)  |  Signup with the unregistered email address and an incorrect format Date of birth.   |   After clicking the button 'Create Account button', should not create an account successfully because the date of birth is wrong format.  |
+| reg_01      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_01) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14)   |  Signup with the unregistered email address and correct signup details then delete the new account after signup.    |  - After click 'Create Account button' button, create account succussfuly with verify that 'ACCOUNT CREATED!' is visible. <br> - After click ‘Delete Account’ button, delete account succussfuly with verify that 'ACCOUNT DELETED!' is visible.   |
+| reg_02      | Test Function (Positive)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_02) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14?t=101)   |  Signup with already the registered email address.   |   Under the signup form shows a message 'Email Address already exist!'  after clicking the signup button.  |
+| reg_03      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_03) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14?t=124)   |  Signup with the incorect format of email address.   |  After click signup button, email input shows a message 'Please include an '@' in the email address..'  |
+| reg_04      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_04) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14?t=143)   |  Signup with a filled-only email.  |  After click 'Signup' button, name input shows a validation message 'Please fill out this field.'   |
+| reg_05      | Test Function (Negative)    |  [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_05) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14?t=161)   |  Signup with a filled-only name.   |   After click 'Signup' button, email input shows a validation message 'Please fill out this field.'  |
+| reg_06      | Test Function (Negative)    |   [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_06) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14?t=178)  |  Signup with the unregistered email address and an incorrect format Date of birth.   |   After clicking the button 'Create Account button', should not create an account successfully because the date of birth is wrong format.  |
+| reg_07      | Test Function (Negative)    |   [Test Step: Wiki](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Register#test-case-reg_07) <br> [Test Step: Video (Youtube)](https://youtu.be/yj741Sh6x14?t=251)  |  Signup with the unregistered email address and correct account information with different name from signup form then delete the new account after signup.    |   - After click 'Create Account button' button, create account succussfuly with verify that 'ACCOUNT CREATED!' is visible. <br> - After click ‘Delete Account’ button, delete account succussfuly with verify that 'ACCOUNT DELETED!' is visible.  |
 
 ## How To Run Test
 
@@ -30,10 +31,10 @@
 
 ## How To Set Test Case Criteria
 
-After running the spec, the script from file `test_registerAndLogin.js` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_register.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of register and check the result of register 'success' or 'failed'.
+After running the spec, the script from file `test_registerAndLogin.js` in folder `cypress/support/test_scripts` will get the criteria value from the sheet with the same name as the test case name that is set in `e2eTestCaseArray` in the Excel file name: `testCaseCriteria_register.xlsx` in the folder: `cypress/fixtures/testCaseCriteria` and convert the criteria value as an object array to control actions of filled form 'Signup' and check the result is 'success' or 'failed'.
 
 <details>
-<summary><b>Scripts: </b>Get test case criteria value from Excel to test login base on login|result and signup|result </summary>
+<summary><b>Scripts: </b>Get test case criteria value from Excel to test filled form 'Signup' base on 'login|result' and 'signup|result'. </summary>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/3c2c2d61-3a40-46cb-9d08-5cbc62297e70" alt="criterial-1" width="800"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/85036dac-8428-4dd4-a12f-b670188985cb" alt="criterial-2" width="800"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/a38e9ed3-50b6-434d-91c5-33487b43452e" alt="criterial-3" width="800"/>
@@ -56,7 +57,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 * **login|email:** Email for signup in 'Signup / Login' page.  (e.g. 'automated.test@mail.com')
 * **login|name:**  Name for signup in 'Signup / Login' page. (e.g. 'Automated Test')
 * **login|result: (Required)** Result after clicking 'Signup' button in 'Signup / Login' page. (e.g. 'success')
-  * **success:** Result has to signup success and go to page filled account informations in signup form.
+  * **success:** Result of signup has to 'success' and go to page filled account informations form.
   * **failed-exist:** Result of signup has to 'failed' with shows the incorrect email or password after clicking the 'Signup' button.
   * **failed-formatEmail:**  Result of signup has to 'failed' with email input shows 'Please include an '@' in the email address..' after clicking the 'Signup' button.
   * **failed-filledEmail:**  Result of signup has to 'failed' with email input shows 'Please fill out this field.' after clicking the 'Signup' button.
@@ -80,10 +81,10 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 * **signup|city:** City of this account. (e.g. 'New York')
 * **signup|zipcode:** Zipcode of this account. (e.g. '10001')
 * **signup|mobile:** Mobile number of this account. (e.g. '00000000001')
-* **signup|result:** Result after clicking 'Create Account' button in signup form (e.g. 'success')
-  * **success:** Result has to filled account information in signup form success and go to create account page.
-  * **failed-dateOfBirth:** Result has to filled account information in signup form 'failed' with not go to create account page.
-* **signup|action:** Action after create account success (e.g. 'logout')
+* **signup|result:** Result after clicking 'Create Account' button in account information form. (e.g. 'success')
+  * **success:** Result of filled account information form has to 'success' and go to create account page.
+  * **failed-dateOfBirth:** Result of filled account information form has to 'failed' and not go to create account page.
+* **signup|action:** Action after create account success. (e.g. 'logout')
   * **logout:** Logout from the new account.
   * **delete:** Delete the new account.
 
@@ -103,7 +104,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/afa9f4a4-04dd-4b1d-a358-cf88d76b6a80" alt="reg_01-test-case-02" width="1000"/>
 </details>
 
-**Test Step Video:** [Youtube](https://youtu.be/6Ldwqt-qWTA)
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14)
 
 **Test Step Image:**
 <details>
@@ -112,7 +113,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 </details>
 
 <details>
-<summary><b>2. Filled:</b> Filled signup form with correct signup details.</summary>
+<summary><b>2. Account information:</b> Filled account information form with correct account information details.</summary>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/3ba137fd-21b9-43d4-aa9d-864304b16b9d" alt="reg_01-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/426a6288-28b2-4b05-889e-a4cb4a80a284" alt="reg_01-03" width="1000"/>
 
@@ -127,14 +128,14 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 </details>
 
 <details>
-<summary><b>5. Delete:</b> Delete the new account by clicking ‘Delete Account’ in the menu header.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b16d925e-0099-45a7-a679-f516035ea665" alt="reg_01-07" width="1000"/>
+<summary><b>4. Delete:</b> Delete the new account by clicking ‘Delete Account’ in the menu header.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b16d925e-0099-45a7-a679-f516035ea665" alt="reg_01-06" width="1000"/>
 </details>
 
 <details>
-<summary><b>6. Check:</b> Check delete account success and already logout after deleting the account.</summary>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/680fde0d-4254-40a4-9147-97b53f8dba6b" alt="reg_01-08" width="1000"/>
-<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b9015446-8db7-47f6-b354-f6118f21043d" alt="reg_01-09" width="1000"/>
+<summary><b>5. Check:</b> Check delete account success and already logout after deleting the account.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/680fde0d-4254-40a4-9147-97b53f8dba6b" alt="reg_01-07" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b9015446-8db7-47f6-b354-f6118f21043d" alt="reg_01-08" width="1000"/>
 </details>
 
 ## Test Case: reg_02
@@ -152,7 +153,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/75aba102-cbc9-4855-a17b-75bfb69e1cdc" alt="reg_02-test-case" width="1000"/>
 </details>
 
-**Test Step Video:** [Youtube](https://youtu.be/77xdBmJIfP4?t=113)
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14?t=101)
 
 **Test Step Image:**
 <details>
@@ -181,7 +182,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/fbb2f0a6-f67b-4922-b190-3187294ed87e" alt="reg_03-test-case" width="1000"/>
 </details>
 
-**Test Step Video:** [Youtube](https://youtu.be/77xdBmJIfP4?t=144)
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14?t=124)
 
 **Test Step Image:**
 <details>
@@ -211,7 +212,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/3dc900be-a86a-4bd5-b595-c9be796603e7" alt="reg_04-test-case" width="1000"/>
 </details>
 
-**Test Step Video:** [Youtube](https://youtu.be/77xdBmJIfP4?t=182)
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14?t=143)
 
 **Test Step Image:**
 <details>
@@ -242,7 +243,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/127d26f9-bfaf-48de-a8ce-8be6026c7f48" alt="reg_05-test-case" width="1000"/>
 </details>
 
-**Test Step Video:** [Youtube](https://youtu.be/77xdBmJIfP4?t=214)
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14?t=161)
 
 **Test Step Image:**
 <details>
@@ -276,7 +277,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/6372e6c0-668c-471a-a9e4-a101dd099290" alt="reg_06-test-case-02" width="1000"/>
 </details>
 
-**Test Step Video:** [Youtube](https://youtu.be/77xdBmJIfP4?t=245)
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14?t=178)
 
 **Test Step Image:**
 <details>
@@ -285,7 +286,7 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 </details>
 
 <details>
-<summary><b>2. Filled:</b> Filled signup form with correct signup details except Date of birth as ‘31 February 1999’.</summary>
+<summary><b>2. Account information:</b> Filled account information form with correct account information details except Date of birth as ‘31 February 1999’.</summary>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/0db0dec5-60c2-4dcf-8f59-da49a43cfe92" alt="reg_06-02-01" width="1000"/>
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/dca382f1-0e5c-4af1-9bf2-7dd2d1e3bf3c" alt="reg_06-03" width="1000"/>
 
@@ -299,7 +300,52 @@ After running the spec, the script from file `test_registerAndLogin.js` in folde
 </details>
 
 
+## Test Case: reg_07
 
+**Test Case:** reg_07
+
+**Test Case Type:** Test Function (Positive) 
+
+**Test Case Detail:**  Signup with the unregistered email address and correct account information with different name from signup form then delete the new account after signup.  
+
+**Expected Result:** After click login, verify that 'Logged in as username' is visible and after click ‘Delete Account’ button, delete account succussfuly with verify that 'ACCOUNT DELETED!' is visible.
+
+<details>
+<summary><b>Test Case Criteria</b></summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/450382c8-8d6b-488a-a288-5bd24b29ff3a" alt="reg_07-test-case-01" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/17f42863-225b-428d-b052-a573ce98926a" alt="reg_07-test-case-02" width="1000"/>
+</details>
+
+**Test Step Video:** [Youtube](https://youtu.be/yj741Sh6x14?t=251)
+
+**Test Step Image:**
+<details>
+<summary><b>1. Signup:</b>  Visit 'Signup/Login' page. Signup with the unregistered email address.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/9e182a22-617b-4433-9ece-5c63069d6b09" alt="reg_07-01" width="1000"/>
+</details>
+
+<details>
+<summary><b>2. Account information:</b> Filled account information form with the  correct account information details but fill in the name which different from the name in the signup form on 'Signup/Login' page.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/2e43cad2-5abd-4ded-90a9-ec94d5a59b19" alt="reg_07-02" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/7b6de157-4d5a-436d-ba66-c02b67a52f8d" alt="reg_07-03" width="1000"/>
+</details>
+
+<details>
+<summary><b>3. Check:</b> Check created account success and check login with the new account successfully with the account name filled in the account information form.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/4cf19a87-75f0-4af0-a349-4c90c427063e" alt="reg_07-04" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/82de2976-f51a-4e31-bf79-3198a90234f6" alt="reg_07-05" width="1000"/>
+</details>
+
+<details>
+<summary><b>4. Delete:</b> Delete the new account by clicking ‘Delete Account’ in the menu header.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/114cda38-3ccb-44ab-a54d-8ee34e7ab212" alt="reg_07-06" width="1000"/>
+</details>
+
+<details>
+<summary><b>5. Check:</b> Check delete account success and already logout after deleting the account.</summary>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/b1b889c0-2b42-4bed-87b3-a2a195af23ae" alt="reg_07-07" width="1000"/>
+<img src="https://github.com/awika-varathon/automationexercise/assets/109526119/5b2bce1e-d87c-4c50-93d5-5eeca863d18f" alt="reg_07-08" width="1000"/>
+</details>
 
 
 
