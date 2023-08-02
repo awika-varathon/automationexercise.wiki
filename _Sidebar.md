@@ -8,9 +8,9 @@
 - [**Test Case Type: Visit**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Visit)
 
 ## Test: Check Products
-- [**Test Case Type: Brands (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Brands)
-- [**Test Case Type: Category (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Brands)
-- [**Test Case Type: Search (WIP)**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Brands)
+- [**Test Case Type: Brands**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Brands)
+- [**Test Case Type: Category**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Category)
+- [**Test Case Type: Search**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Search)
 
 ## Test: Filled Form
 - [**Test Case Type: Contact Us**](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Contact-Us)
