@@ -27,10 +27,10 @@
   - [**Add:** order_03](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_03)
   - [**Add**: order_04](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_04)
   - [**Add:** order_05](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_05)
-  - [**AddOn:** order_06](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_06)
+  - [**Add-on:** order_06](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_06)
   - [**Delete:** order_07](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_07)
-  - [**AddOn & Delete:** order_08](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_08)
-  - [**Negative Case:** order_09](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_09)
-  - [**Negative Case:** order_10](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_10)
+  - [**Add-on & Delete:** order_08](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_08)
+  - [**Error Case:** order_09](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_09)
+  - [**Error Case:** order_10](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-order_10)
 <br>
 <br>
