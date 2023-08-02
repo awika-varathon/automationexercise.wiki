@@ -1,14 +1,16 @@
 # About
-**Website:** https://www.automationexercise.com/
+**Website:** [automationexercise](https://www.automationexercise.com/)
 
 **Detail Of Website:** Clothes E-commerce website for automation practice and api testing.
+
+**Created test cases based on:** [automationexercise|Test Cases](https://www.automationexercise.com/test_cases)
 
 <img src="https://github.com/awika-varathon/automationexercise/assets/109526119/6d51d845-37b6-4351-9499-ec85ea2f1b12" alt="automationexercise" width="600"/>
 
 # Project Progress
 
 **Developing Timeline**: **July 2023**<br>
-**Progress:** **WIP (Update 1 August 2023)**
+**Progress:** **Done (Update 2 August 2023)**
 
 
 ## Test Check Elements
@@ -18,17 +20,17 @@
 
 ## Test Check Products
 
-**Test Case Type: Brands - Visit & check products in Brands pages**
+**[Test Case Type: Brands](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Brands) - Test visit and check products in Brands pages**
 - [x] Developing test scripts (100%)
-- [ ] Writting Wiki
+- [x] Writting Wiki (100%)
 
-**Test Case Type: Category - Visit & check products in Category pages**
+**[Test Case Type: Category](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Category) - Test visit and check products in Category pages**
 - [x] Developing test scripts (100%)
-- [ ] Writting Wiki
+- [x] Writting Wiki (100%)
 
-**Test Case Type: Search - Search the product in Products Page and check products in Search page.**
+**[Test Case Type: Search](https://github.com/awika-varathon/automationexercise/wiki/Test-Cases-Search) - Test search the product in Products Page and check products in Search page.**
 - [x] Developing test scripts (100%)
-- [ ] Writting Wiki
+- [x] Writting Wiki (100%)
 
 ## Test Filled Form
 
